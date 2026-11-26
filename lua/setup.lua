@@ -176,6 +176,7 @@ require("nvim-treesitter").install({
   "lua",
   "rust",
   "svelte",
+  "html",
   "javascript",
   "typescript",
   "zig",
